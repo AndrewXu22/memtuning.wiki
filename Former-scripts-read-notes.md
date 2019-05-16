@@ -58,3 +58,15 @@ define an awk script, use braces surrounded by single quotation marks: `'{print 
 Use : as the input field separator and print first field only i.e. usernames (will print the the first field. all other fields are ignored). Sometimes the separator in some files is not space nor tab but something else. You can specify it using –F option:
 
 `awk -F':' '{ print  }' /etc/passwd`
+
+### egrep:
+
+egrep command searches for a text pattern, using extended regular expressions to perform the match. Running egrep is equivalent to running grep with the -E option.
+
+`egrep [options] PATTERN [FILE...]`
+
+**-v, --invert-match**:  It prints the lines that does not match with the pattern.
+
+Example: count the number of lines in lots_o_bits which either start with 1 or end with 01
+
+`egrep -c '^1|01$' lots_o_bits`
