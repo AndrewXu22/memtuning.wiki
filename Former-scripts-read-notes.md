@@ -1,4 +1,4 @@
-### **nvprof**:
+ ## <span style="color:red">nvprof</span>:
 
 see original script: 
 `nvprof --metrics flop_count_sp_fma,flop_count_dp_fma,inst_compute_ld_st,inst_executed,inst_fp_32,inst_fp_64,inst_integer,dram_read_transactions,dram_write_transactions --log-file output.log ./spmv`
@@ -24,7 +24,7 @@ For example, “sort -k 2.3” should sort by the second field, starting with th
 
 The output of command1 as the input of command 2.
 
-### [awk](https://likegeeks.com/awk-command/):
+## [awk](https://likegeeks.com/awk-command/):
 
 AWK is a programming language that is designed for processing text-based data, either in files or data streams, or using shell pipes.
 
@@ -59,7 +59,15 @@ Use : as the input field separator and print first field only i.e. usernames (wi
 
 `awk -F':' '{ print  }' /etc/passwd`
 
-### egrep:
+## awk and gsub:
+
+gsub is the the following built-in String functions of awk.
+
+`gsub(find-regex, replace, string)`
+
+gsub stands for global substitution. It replaces every occurrence of **find-regex** with **replace**. The third parameter is optional. If it is omitted, then $0 is used.
+
+## egrep:
 
 egrep command searches for a text pattern, using extended regular expressions to perform the match. Running egrep is equivalent to running grep with the -E option.
 
