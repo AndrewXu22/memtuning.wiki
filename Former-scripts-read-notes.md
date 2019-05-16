@@ -34,22 +34,22 @@ define an awk script, use braces surrounded by single quotation marks: `'{print 
 
 **-f file** :    To specify a file that contains awk script.
 
-*  $0 for the whole line.
-*  $1 for the first field.
-*  $2 for the second field.
-*  $n for the nth field.
-*  RS Specifies the record separator.
-*  FS Specifies the field separator.
-*  OFS Specifies the Output separator.
-*  ORS Specifies the Output separator.
-*  ARGC Retrieves the number of passed parameters.
-*  ARGV  Retrieves the command line parameters.
-*  ENVIRON  Array of the shell environment variables and corresponding values.
-*  FILENAME The file name that is processed by awk.
-*  NF  Fields count of the line being processed.
-*  NR  Retrieves total count of processed records.
-*  FNR  The record which is processed.
-*  IGNORECASE  To ignore the character case.
+*  **$0** for the whole line.
+*  **$1** for the first field.
+*  **$2** for the second field.
+*  **$n** for the nth field.
+*  **RS** Specifies the record separator.
+*  **FS** Specifies the field separator.
+*  **OFS** Specifies the Output separator.
+*  **ORS** Specifies the Output separator.
+*  **ARGC** Retrieves the number of passed parameters.
+*  **ARGV**  Retrieves the command line parameters.
+*  **ENVIRON**  Array of the shell environment variables and corresponding values.
+*  **FILENAME** The file name that is processed by awk.
+*  **NF**  Fields count of the line being processed.
+*  **NR**  Retrieves total count of processed records.
+*  **FNR**  The record which is processed.
+*  **IGNORECASE**  To ignore the character case.
 
 **Print a Text File**:  `awk '{ print }' /etc/passwd`
 
