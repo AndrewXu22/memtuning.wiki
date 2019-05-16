@@ -23,3 +23,24 @@ For example, “sort -k 2.3” should sort by the second field, starting with th
 `command1 | command2`
 
 The output of command1 as the input of command 2.
+
+### [awk](https://likegeeks.com/awk-command/):
+
+AWK is a programming language that is designed for processing text-based data, either in files or data streams, or using shell pipes.
+
+**-F fs** :   To specify a file separator.
+
+**-f file** :    To specify a file that contains awk script.
+
+*  for the whole line.
+*  for the first field.
+*  for the second field.
+* $n for the nth field.
+
+**Print a Text File**:  `awk '{ print }' /etc/passwd`
+
+**Print Specific Field**:
+
+Use : as the input field separator and print first field only i.e. usernames (will print the the first field. all other fields are ignored):
+
+`awk -F':' '{ print  }' /etc/passwd`
