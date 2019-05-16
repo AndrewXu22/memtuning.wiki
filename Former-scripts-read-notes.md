@@ -1,0 +1,19 @@
+### **nvprof**:
+
+see original script: 
+`nvprof --metrics flop_count_sp_fma,flop_count_dp_fma,inst_compute_ld_st,inst_executed,inst_fp_32,inst_fp_64,inst_integer,dram_read_transactions,dram_write_transactions --log-file output.log ./spmv`
+
+
+The nvprof profiling tool enables you to collect and view profiling data from the command-line.
+
+Note: Use `--export-profile` to specify an export file.
+
+Change the scope of subsequent `--events, --metrics, --query-events and --query-metrics` options:
+
+Multiple metric names separated by comma can be specified. Which device(s) are profiled is controlled by the `--devices` option. Otherwise metrics will be collected on all devices. For a list of available metrics, use `--query-metrics`. Use `--metrics all` to profile all metrics available for each device. Use `--devices` and `--kernels` to select a specific kernel invocation. Note: `--metrics all` does not include some metrics which are needed for Visual Profiler's source level analysis. For that, use `--analysis-metrics`.
+
+### **Sort**: 
+
+The “sort” command on Solaris has a “-k” switch for sorting by a particular field. For example, “sort -k 2” will sort by the second field on each line of input. Parts of fields can be further specified with “-k n.m“, says the man page.
+
+For example, “sort -k 2.3” should sort by the second field, starting with the third character in that field.
