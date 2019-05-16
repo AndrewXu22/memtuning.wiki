@@ -78,3 +78,7 @@ egrep command searches for a text pattern, using extended regular expressions to
 Example: count the number of lines in lots_o_bits which either start with 1 or end with 01
 
 `egrep -c '^1|01$' lots_o_bits`
+
+## eval:
+
+eval - construct command by concatenating arguments
