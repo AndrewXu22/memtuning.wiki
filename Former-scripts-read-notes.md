@@ -32,10 +32,10 @@ AWK is a programming language that is designed for processing text-based data, e
 
 **-f file** :    To specify a file that contains awk script.
 
-*  for the whole line.
-*  for the first field.
-*  for the second field.
-* $n for the nth field.
+*  $0 for the whole line.
+*  $1 for the first field.
+*  $2 for the second field.
+*  $n for the nth field.
 
 **Print a Text File**:  `awk '{ print }' /etc/passwd`
 
