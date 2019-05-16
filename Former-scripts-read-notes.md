@@ -43,6 +43,6 @@ define an awk script, use braces surrounded by single quotation marks: `'{print 
 
 **Print Specific Field**:
 
-Use : as the input field separator and print first field only i.e. usernames (will print the the first field. all other fields are ignored):
+Use : as the input field separator and print first field only i.e. usernames (will print the the first field. all other fields are ignored). Sometimes the separator in some files is not space nor tab but something else. You can specify it using –F option:
 
 `awk -F':' '{ print  }' /etc/passwd`
