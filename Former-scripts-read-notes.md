@@ -82,3 +82,7 @@ Example: count the number of lines in lots_o_bits which either start with 1 or e
 ## eval:
 
 eval - construct command by concatenating arguments
+
+## wc
+
+'wc' prints one line of counts for each file, and if the file was given as an argument, it prints the file name following the counts. 
