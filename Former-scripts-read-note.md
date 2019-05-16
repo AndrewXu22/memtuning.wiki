@@ -1,4 +1,8 @@
+**Nvprof**:
 
+The nvprof profiling tool enables you to collect and view profiling data from the command-line.
+
+Note: Use **--export-profile** to specify an export file.
 
 **Sort**: 
 
