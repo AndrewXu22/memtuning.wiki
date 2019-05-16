@@ -28,7 +28,7 @@ The output of command1 as the input of command 2.
 
 AWK is a programming language that is designed for processing text-based data, either in files or data streams, or using shell pipes.
 
-define an awk script, use braces surrounded by single quotation marks: `'{ print "Hello World" }'`
+define an awk script, use braces surrounded by single quotation marks: `'{print "Hello World"}'`
 
 **-F fs** :   To specify a file separator.
 
