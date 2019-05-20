@@ -36,3 +36,23 @@ Interactive use example, from the login node command line. Specifies 2 nodes (-N
 3. For script: 
 * Remember to get the **.out** file in spam benchmark before run the script: go to **spmv** directory then use "**make check**".
 * Modify the script in nvprof ---xxx--- ./**spmv.out**
+
+Sample output in output.log:
+
+==1818== NVPROF is profiling process 1818, command: ./spmv.out
+==1818== Some kernel(s) will be replayed on device 0 in order to collect all events/metrics.
+==1818== Profiling application: ./spmv.out
+==1818== Profiling result:
+==1818== Metric result:
+Invocations                               Metric Name                                Metric Description         Min         Max         Avg
+Device "Tesla V100-SXM2-16GB (0)"
+    Kernel: spmv_kernel(float const *, int const *, int const *, float const *, int, float*)
+          5                         flop_count_sp_fma   Floating Point Operations(Single Precision FMA)     5193216     5193216     5193216
+          5                         flop_count_dp_fma   Floating Point Operations(Double Precision FMA)           0           0           0
+          5                        inst_compute_ld_st                           Load/Store Instructions    18660096    18660096    18660096
+          5                             inst_executed                             Instructions Executed     2602148     2602148     2602148
+          5                                inst_fp_32                           FP Instructions(Single)     5693184     5693184     5693184
+          5                                inst_fp_64                           FP Instructions(Double)           0           0           0
+          5                              inst_integer                              Integer Instructions    27354964    27354964    27354964
+          5                    dram_read_transactions                   Device Memory Read Transactions     1370783     1372163     1371293
+          5                   dram_write_transactions                  Device Memory Write Transactions      110097      110520      110358
