@@ -18,3 +18,15 @@
 Interactive use example, from the login node command line. Specifies 2 nodes (-N), 16 tasks (-n) and the interactive **pdebug** partition (-p):
 
 `srun -N2 -n16 -ppdebug myexe`
+
+
+# Run script in AWS GPU instance
+
+1. AWS GPU instance only has a GPU, does not have driver, so the first step is to install NVIDIA Driver by following the official installation:
+
+[Install GPU driver](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-nvidia-driver.html)
+
+
+In the step 7, for P3 instance, get the proper driver here: [driver](https://www.nvidia.com/content/DriverDownload-March2009/confirmation.php?url=/tesla/390.116/NVIDIA-Linux-x86_64-390.116.run&lang=us&type=Tesla)
+
+2. Now install CUDA:
