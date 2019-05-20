@@ -29,4 +29,5 @@ Interactive use example, from the login node command line. Specifies 2 nodes (-N
 
    In the step 7, for P3 instance, get the proper driver here: [driver](https://www.nvidia.com/content/DriverDownload-March2009/confirmation.php?url=/tesla/390.116/NVIDIA-Linux-x86_64-390.116.run&lang=us&type=Tesla)
 
+ Example: http://us.download.nvidia.com/tesla/**390.116**/NVIDIA-Linux-x86_64-**390.116**.run
 2. Now install CUDA:
