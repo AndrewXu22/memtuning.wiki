@@ -6,20 +6,28 @@
 
   `$ rm -r /tmp/conf/ /tmp/backup`
 
-3. Delete all images with none tag:
+## Docker:
+
+1. Delete all images with none tag:
 
 `docker rmi -f $(docker images --filter "dangling=true" -q --no-trunc)`
 
-3. Get access to docker daemon
+2. Pull an image:
+
+`docker image pull alpine`
+
+3. Create a new image from Dockerfile:
+
+`docker image build -t hello:v0.2 .`
+
+4. Run a container with new image:
+
+`docker container run hello:v0.2`
+
+5. Get access to docker daemon
 
 'docker login'
 
 name:hailu pwd: x...03..
 
 
-when get the following error in run "docker run..."
-
-`docker: Got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Post http://%2Fvar%2Frun%2Fdocker.sock/v1.26/containers/create: dial unix /var/run/docker.sock: connect: permission denied.
-See 'docker run --help'.`
-
-Try to get the docker user access with 
