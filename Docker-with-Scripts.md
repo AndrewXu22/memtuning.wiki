@@ -31,3 +31,19 @@
 name:hailu pwd: x...03..
 
 
+## Install Nvidia-docker error:
+
+xu20@ip-172-31-60-10:~$ sudo apt-get install -y nvidia-docker2
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+Some packages could not be installed. This may mean that you have
+requested an impossible situation or if you are using the unstable
+distribution that some required packages have not yet been created
+or been moved out of Incoming.
+The following information may help to resolve the situation:
+
+The following packages have unmet dependencies:
+ nvidia-docker2 : Depends: docker-ce (= 5:18.09.6~3-0~ubuntu-bionic) but it is not installable or
+                           docker-ee (= 5:18.09.6~3-0~ubuntu-bionic) but it is not installable
+E: Unable to correct problems, you have held broken packages.
