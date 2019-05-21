@@ -1,3 +1,8 @@
+Copy a folder called /tmp/conf to /tmp/backup:
+
+`$ cp -avr /tmp/conf/ /tmp/backup`
+
+
 1. Get access to docker daemon
 
 'docker login'
@@ -11,4 +16,3 @@ when get the following error in run "docker run..."
 See 'docker run --help'.`
 
 Try to get the docker user access with 
-
