@@ -1,9 +1,16 @@
-Copy a folder called /tmp/conf to /tmp/backup:
+1. Copy a folder called /tmp/conf to /tmp/backup:
 
-`$ cp -avr /tmp/conf/ /tmp/backup`
+  `$ cp -avr /tmp/conf/ /tmp/backup`
 
+2. Delete a folder called /tmp/conf
 
-1. Get access to docker daemon
+  `$ rm -r /tmp/conf/ /tmp/backup`
+
+3. Delete all images with none tag:
+
+`docker rmi -f $(docker images --filter "dangling=true" -q --no-trunc)`
+
+3. Get access to docker daemon
 
 'docker login'
 
