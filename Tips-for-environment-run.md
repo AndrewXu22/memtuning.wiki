@@ -3,6 +3,16 @@
 
 # Run jobs in LC nodes:
 
+#run interactive jobs# 
+
+'run 0N1 -n1 -ppvis xxx.sh'
+
+make script in log-in node:
+
+`module avail` :manager different version of driver
+
+`module load cuda/10.0.130`:load specific version of driver
+
 ## Interactive Jobs (pdebug):
 * Most LC clusters have a pdebug partition that permits users to run "interactively" from a login node.
 * Your job is launched from the login node command line using the srun command - covered in the Starting Jobs section.
