@@ -1,6 +1,6 @@
 1. Copy a folder called /tmp/conf to /tmp/backup:
 
-  `$ cp -avr /tmp/conf/ /tmp/backup`
+  `$ cp -avr ~/tmp/conf/ ~/tmp/backup`
 
 2. Delete a folder called /tmp/conf
 
