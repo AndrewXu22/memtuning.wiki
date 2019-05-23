@@ -67,15 +67,15 @@ Device "Tesla V100-SXM2-16GB (0)"
           5                    dram_read_transactions                   Device Memory Read Transactions     1370783     1372163     1371293
           5                   dram_write_transactions                  Device Memory Write Transactions      110097      110520      110358
 
-# Install CUDA and Nvidia drive rain AWS instance
+# Install CUDA and NVIDIA Driver in AWS instance
 
-1.install cuda before the driver
+### 1.install cuda before the driver
 
   get the proper cuda-toolkit from here: [link](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1804&target_type=debnetwork)
 
   follow the Installation Instruction (4 steps) in the page
 
-2.install Nvidia driver 
+### 2.install Nvidia driver 
 
   follow the instruction in AWS tutorial ([AWS](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-nvidia-driver.html)). Note that use **ubuntu** and **P3** instance.
 
