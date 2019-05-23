@@ -30,6 +30,9 @@
 
 name:hailu pwd: x...03..
 
+6. delete an image
+
+`docker image rmi -f image_ID`
 
 ## Install Nvidia-docker error:
 
