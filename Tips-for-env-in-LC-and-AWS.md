@@ -98,3 +98,6 @@ Device "Tesla V100-SXM2-16GB (0)"
 2. Uninstall docker and reinstall newest docker in AWS
   
   Follow this tutorial: [Install Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
+
+# Adding a file to a repository using the command line: [link](https://help.github.com/en/articles/adding-a-file-to-a-repository-using-the-command-line)
+ 
