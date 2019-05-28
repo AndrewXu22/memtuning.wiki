@@ -88,3 +88,13 @@ Device "Tesla V100-SXM2-16GB (0)"
   follow the instruction in AWS tutorial ([AWS](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-nvidia-driver.html)). Note that use **ubuntu** and **P3** instance.
 
   In step 7, ge the proper driver from wget in Nvidia website: ([driver](https://www.nvidia.com/Download/index.aspx?lang=en-us))
+
+# Use Nvidia-docker 2.0 in AWS instance:
+
+1. First try apt-get install Nvidia-docker
+
+  Note: if current docker version in instance is the newest, it will automatically install the Nvidia-docker. If docker is not the newest, it will show msg about it.
+
+2. Uninstall docker and reinstall newest docker in AWS
+  
+  Follow this tutorial: 
