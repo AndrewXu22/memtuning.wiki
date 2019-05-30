@@ -106,3 +106,9 @@ Device "Tesla V100-SXM2-16GB (0)"
 [Supported GPU](https://docs.nvidia.com/nsight-compute/ReleaseNotes/index.html#gpu-support)
 
 [LC GPU details](https://computing.llnl.gov/tutorials/linux_clusters/#GPU)
+
+| LC cluster | Nsight tunable | Details|
+| Pascal | No | Pascal GP100|
+| Surface | No |  Kepler GK110B  |
+| Lassen | Yes | Volta |
+| Oslic | | |
