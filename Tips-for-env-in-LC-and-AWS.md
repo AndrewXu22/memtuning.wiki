@@ -107,8 +107,10 @@ Device "Tesla V100-SXM2-16GB (0)"
 
 [LC GPU details](https://computing.llnl.gov/tutorials/linux_clusters/#GPU)
 
-| LC cluster | Nsight tunable | Details|
+| LC cluster | Nsight runable | Details|
+|------|------|----|
 | Pascal | No | Pascal GP100|
 | Surface | No |  Kepler GK110B  |
 | Lassen | Yes | Volta |
 | Oslic | | |
+
