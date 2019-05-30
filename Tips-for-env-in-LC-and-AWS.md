@@ -100,4 +100,8 @@ Device "Tesla V100-SXM2-16GB (0)"
   Follow this tutorial: [Install Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
 
 # Adding a file to a repository using the command line: [link](https://help.github.com/en/articles/adding-a-file-to-a-repository-using-the-command-line)
+
+# Supported GPU in Nsight:
+
+[Supported GPU](https://docs.nvidia.com/nsight-compute/ReleaseNotes/index.html#gpu-support)
  
