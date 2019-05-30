@@ -104,4 +104,5 @@ Device "Tesla V100-SXM2-16GB (0)"
 # Supported GPU in Nsight:
 
 [Supported GPU](https://docs.nvidia.com/nsight-compute/ReleaseNotes/index.html#gpu-support)
- 
+
+[LC GPU details](https://computing.llnl.gov/tutorials/linux_clusters/#GPU)
