@@ -2,6 +2,10 @@
 
 `git checkout -b topic/newbranch`
 
+check all branch:
+
+`git branch`
+
 2. Stage the file for commit to your local repository.
 
 `$ git add .`
