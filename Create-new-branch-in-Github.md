@@ -22,6 +22,6 @@ check all branch:
 
 If have the msg: fatal: The current branch feature/NEWBRANCH has no upstream branch. To push the current branch and set the remote as upstream, use:
 
-`git push --set-upstream origin feature/feature/NEWBRANCH`
+`git push --set-upstream origin newbranch`
 
 5. Goto Github, and merge the two branches
