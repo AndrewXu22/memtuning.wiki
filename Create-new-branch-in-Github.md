@@ -25,3 +25,8 @@ If have the msg: fatal: The current branch feature/NEWBRANCH has no upstream bra
 `git push --set-upstream origin newbranch`
 
 5. Goto Github, and merge the two branches
+
+
+6. If delete wrong file, use this to recover to the former version:
+
+`git reset --hard HEAD`
