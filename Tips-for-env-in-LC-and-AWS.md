@@ -19,6 +19,12 @@ make script in log-in node:
 
 `module load cuda/10.0.130` : load specific version of driver
 
+
+## Use Lassen Supercomputer
+
+get one computation node and specify the minutes need
+`lalloc 1 -W 480 `
+
 ## Interactive Jobs (pdebug):
 
 * Most LC clusters have a pdebug partition that permits users to run "interactively" from a login node.
