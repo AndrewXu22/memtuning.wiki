@@ -23,6 +23,7 @@ make script in log-in node:
 ## Use Lassen Supercomputer
 
 get one computation node and specify the minutes need
+
 `lalloc 1 -W 480 `
 
 ## Interactive Jobs (pdebug):
